@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="brand_blue">#1F6FE5</color>
+    <color name="brand_blue_light">#4F9BF5</color>
+    <color name="text_primary">#17212E</color>
+    <color name="text_secondary">#6C7B8F</color>
+    <color name="card_stroke">#E2EAF5</color>
+    <color name="page_background">#F1F6FD</color>
+    <color name="hero_text_secondary">#D9E9FF</color>
+</resources>
